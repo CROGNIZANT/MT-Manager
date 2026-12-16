@@ -1,17 +1,17 @@
-# MT-Manager (English, privacy-focused build)
+# MT-Manager (privacy-focused build)
 
-This is an English-localized, privacy-focused build of MT Manager 2.14.5.
+This is an privacy-focused build of MT Manager 2.14.5.
 
 ## Changes from the upstream APK
 
-- All remaining Chinese strings in the default locale translated to English.
+- Default locale strings are in English.
 - All Umeng analytics / user-tracking SDK classes and call sites removed.
 - Creator attribution changed to **krish singh — Made in India**.
 - Rebuilt and signed as a standalone installable APK.
 
 ## Files
 
-- `MT-Manager_2.14.5_English.apk` — signed, installable APK.
+- `MT-Manager_2.14.5.apk` — signed, installable APK.
 
 ## Notes
 
